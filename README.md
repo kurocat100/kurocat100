@@ -1,6 +1,6 @@
 <h1>Hello there</h1>
-<h3> I am kurocat100 (in GitHub)</h3>
-<h3> I am kuroneko100 (in Minecraft, Discord)</h3>
+<h3> I am kurocat100 (at GitHub, Minecraft, GitHub)</h3>
+<h3> I am kuroneko100 (at Minecraft-SubAccount)</h3>
 
 <a href="https://github.com/kurocat100/kurocat100)">
   <picture>
